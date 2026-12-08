@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;    
+}
+
+:root {
+    --color-white: #ffffff;
+    --color-dark: #171616;
+    --color-black: #000000;
+
+    --font-title: "Lavishly Yours", cursive;
+    --font-body: "Lemonada", cursive;
+}
